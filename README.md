@@ -15,8 +15,8 @@ A super lightweight pure Python MoE model designed for offline prediction of Phi
 
 ## Usage / 怎么使用？
 
-1. Download `index_final_v20.html` from this repository.
-   - 下载本仓库的 `index_final_v20.html` 文件。
+1. Download `Phiai.html` from this repository.
+   - 下载本仓库的 `Phiai.html` 文件。
 2. Open it with any web browser (PC, tablet, or phone).
    - 双击用浏览器打开（手机、电脑、平板完美适配）。
 3. Import a Phi（phira/rpe） chart .json file and get the predicted difficulty instantly.
